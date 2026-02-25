@@ -1,0 +1,11 @@
+{
+    "editor.defaultFormatter": "jinxdash.prettier-rust",
+    "notebook.defaultFormatter": "jinxdash.prettier-rust",
+    "css.format.enable": true,
+    "less.format.enable": true,
+    "scss.format.enable": true,
+    "editor.formatOnSave": true,
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
+}
