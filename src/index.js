@@ -2,18 +2,16 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import reportWebVitals from './reportWebVitals';
-// import { Provider } from 'react-redux';
-import { Provider } from './question-answer/context';
-import App from './question-answer/App';
+
+import App from './library_managment/App';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
 
   <React.StrictMode>
-   
-    <Provider>
+  
+    
       <App/>
-    </Provider>
     
   </React.StrictMode>
 
